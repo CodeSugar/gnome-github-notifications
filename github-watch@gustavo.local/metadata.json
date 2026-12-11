@@ -1,0 +1,8 @@
+{
+  "uuid": "github-watch@gustavo.local",
+  "name": "GitHub Watch",
+  "description": "Watch GitHub Actions runs and pull requests through the gh CLI, and get a notification and a bell sound when a run finishes or a PR is ready to merge. Polling stops on its own once an item is done.",
+  "shell-version": ["46", "47", "48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.github-watch",
+  "version-name": "1.0"
+}

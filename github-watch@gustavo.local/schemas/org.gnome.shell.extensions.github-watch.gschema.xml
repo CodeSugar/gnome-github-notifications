@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <enum id="org.gnome.shell.extensions.github-watch.sound">
+    <value nick="chime" value="0"/>
+    <value nick="bell" value="1"/>
+    <value nick="alert" value="2"/>
+  </enum>
+  <schema id="org.gnome.shell.extensions.github-watch" path="/org/gnome/shell/extensions/github-watch/">
+    <key name="notifications-enabled" type="b">
+      <default>true</default>
+      <summary>Show desktop notifications</summary>
+    </key>
+    <key name="sound-enabled" type="b">
+      <default>true</default>
+      <summary>Play a bell sound</summary>
+    </key>
+    <key name="sound-choice" enum="org.gnome.shell.extensions.github-watch.sound">
+      <default>'chime'</default>
+      <summary>Which sound to play</summary>
+    </key>
+    <key name="interval-minutes" type="u">
+      <range min="1" max="60"/>
+      <default>2</default>
+      <summary>Minutes between checks</summary>
+    </key>
+    <key name="gh-path" type="s">
+      <default>''</default>
+      <summary>Path to the gh executable (empty means auto-detect)</summary>
+    </key>
+    <key name="test-trigger" type="x">
+      <default>0</default>
+      <summary>Internal: the preferences window bumps this to fire a test alert</summary>
+    </key>
+    <key name="items" type="s">
+      <default>'[]'</default>
+      <summary>Internal: watched items as JSON</summary>
+    </key>
+  </schema>
+</schemalist>
