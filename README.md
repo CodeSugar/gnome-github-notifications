@@ -6,14 +6,15 @@
 ![License: GPL-2.0-or-later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)
 ![Requires gh CLI](https://img.shields.io/badge/requires-gh%20CLI-181717?logo=github)
 
-<!-- Screenshot: open the menu with one PR and one Actions run being watched,
-     capture with the GNOME screenshot tool (Print Screen), crop to the menu,
-     and save it as docs/screenshot.png. -->
-![GitHub Watch panel menu](docs/screenshot.png)
+<!-- docs/screenshot.png is a 2x capture of demo data (fake repo acme/rocket-app),
+     so it is shown at half its pixel width. -->
+<img src="docs/screenshot.png" alt="GitHub Watch panel menu watching a pull request and an Actions run" width="432">
 
 You pushed a fix. CI takes 14 minutes. Your reviewer said "will look after lunch". So you keep a tab open and refresh it every few minutes.
 
 **GitHub Watch does the refreshing for you.** Paste a link, get on with your work, and a desktop notification plus a bell tells you when there's something to do.
+
+<img src="docs/notification.png" alt="GitHub Watch notification: Ready to merge, acme/rocket-app#482" width="529">
 
 ## Why you'll like it
 
